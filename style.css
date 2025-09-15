@@ -1,0 +1,174 @@
+body {
+    font-family: 'Poppins', sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f0f2f5;
+    color: #333;
+    line-height: 1.6;
+}
+
+header {
+    background: url('https://via.placeholder.com/1200x600') no-repeat center center/cover;
+    color: white;
+    text-align: center;
+    padding: 100px 20px;
+    position: relative;
+}
+
+header::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.6);
+    z-index: 1;
+}
+
+.hero {
+    position: relative;
+    z-index: 2;
+}
+
+nav {
+    background-color: #1a1a1a;
+    padding: 10px 0;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+nav ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    justify-content: center;
+}
+
+nav li a {
+    color: white;
+    text-decoration: none;
+    font-weight: 600;
+    padding: 15px 25px;
+    display: block;
+    transition: background-color 0.3s;
+}
+
+nav li a:hover {
+    background-color: #333;
+}
+
+main {
+    max-width: 900px;
+    margin: 20px auto;
+    padding: 20px;
+}
+
+section {
+    background-color: white;
+    padding: 40px;
+    margin-bottom: 20px;
+    border-radius: 8px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+h1, h2 {
+    color: #d32f2f;
+}
+
+h1 {
+    font-size: 3.5em;
+    margin-bottom: 0;
+}
+
+.biografia {
+    display: flex;
+    gap: 30px;
+    align-items: center;
+}
+
+.biografia img {
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+.estatisticas table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+}
+
+.estatisticas th, .estatisticas td {
+    border: 1px solid #ddd;
+    padding: 12px;
+    text-align: left;
+}
+
+.estatisticas th {
+    background-color: #f2f2f2;
+    font-weight: 600;
+}
+
+.estatisticas tr:nth-child(even) {
+    background-color: #f9f9f9;
+}
+
+.nota {
+    font-size: 0.8em;
+    color: #ff6464;
+    margin-top: 10px;
+}
+
+.premios-lista {
+    list-style: none;
+    padding: 0;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    justify-content: center;
+    font-size: 1.2em;
+}
+
+.premios-lista li {
+    background-color: #e0e0e0;
+    padding: 15px 25px;
+    border-radius: 5px;
+    font-weight: 600;
+}
+
+.galeria-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 15px;
+    margin-top: 20px;
+}
+
+.galeria-grid img {
+    width: 100%;
+    height: auto;
+    border-radius: 8px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s;
+}
+
+.galeria-grid img:hover {
+    transform: scale(1.05);
+}
+
+footer {
+    text-align: center;
+    padding: 20px;
+    background-color: #1a1a1a;
+    color: white;
+    margin-top: 20px;
+}
+
+/* Responsividade básica */
+@media (max-width: 768px) {
+    .biografia {
+        flex-direction: column;
+        text-align: center;
+    }
+}
